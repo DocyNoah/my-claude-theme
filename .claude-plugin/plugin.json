@@ -1,0 +1,6 @@
+{
+  "name": "theme-switcher",
+  "version": "0.1.0",
+  "description": "채팅 우클릭으로 테마 패널을 열고 Default·GitHub Dark·Dreamy 계열 테마를 고릅니다",
+  "types": "./types/index.d.ts"
+}

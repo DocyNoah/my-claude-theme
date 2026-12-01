@@ -1,0 +1,5 @@
+{
+  "name": "my-claude-theme",
+  "owner": { "name": "DocyNoah" },
+  "plugins": [{ "name": "theme-switcher", "source": "./" }]
+}
